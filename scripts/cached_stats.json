@@ -1,9 +1,8 @@
 {
-  "total": 930,
-  "active": 155,
+  "total": 929,
+  "active": 154,
   "best_week": 72,
   "weekly": [
-    2,
     10,
     11,
     12,
@@ -55,16 +54,10 @@
     7,
     11,
     6,
-    15
+    16,
+    0
   ],
   "weeks": [
-    [
-      {
-        "contributionCount": 2,
-        "date": "2025-11-29",
-        "weekday": 6
-      }
-    ],
     [
       {
         "contributionCount": 0,
@@ -1984,9 +1977,16 @@
         "weekday": 5
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 2,
         "date": "2026-11-28",
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "contributionCount": 0,
+        "date": "2026-11-29",
+        "weekday": 0
       }
     ]
   ],
