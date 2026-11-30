@@ -1,6 +1,6 @@
 {
-  "total": 929,
-  "active": 154,
+  "total": 939,
+  "active": 156,
   "best_week": 72,
   "weekly": [
     10,
@@ -55,15 +55,10 @@
     11,
     6,
     16,
-    0
+    10
   ],
   "weeks": [
     [
-      {
-        "contributionCount": 0,
-        "date": "2025-11-30",
-        "weekday": 0
-      },
       {
         "contributionCount": 1,
         "date": "2025-12-01",
@@ -1984,16 +1979,21 @@
     ],
     [
       {
-        "contributionCount": 0,
+        "contributionCount": 6,
         "date": "2026-11-29",
         "weekday": 0
+      },
+      {
+        "contributionCount": 4,
+        "date": "2026-11-30",
+        "weekday": 1
       }
     ]
   ],
   "current": {
-    "length": 4,
+    "length": 6,
     "start": "2026-11-25",
-    "end": "2026-11-28"
+    "end": "2026-11-30"
   },
   "longest": {
     "length": 12,
@@ -2003,7 +2003,7 @@
   "by_size": [
     [
       "Python",
-      2049312
+      2193166
     ],
     [
       "JavaScript",
@@ -2019,7 +2019,7 @@
     ],
     [
       "Rust",
-      388632
+      413717
     ]
   ],
   "by_repo": [
