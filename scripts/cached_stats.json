@@ -1,9 +1,9 @@
 {
-  "total": 939,
-  "active": 156,
+  "total": 952,
+  "active": 155,
   "best_week": 72,
   "weekly": [
-    10,
+    9,
     11,
     12,
     7,
@@ -55,20 +55,10 @@
     11,
     6,
     16,
-    10
+    24
   ],
   "weeks": [
     [
-      {
-        "contributionCount": 1,
-        "date": "2025-12-01",
-        "weekday": 1
-      },
-      {
-        "contributionCount": 0,
-        "date": "2025-12-02",
-        "weekday": 2
-      },
       {
         "contributionCount": 6,
         "date": "2025-12-03",
@@ -1984,16 +1974,26 @@
         "weekday": 0
       },
       {
-        "contributionCount": 4,
+        "contributionCount": 18,
         "date": "2026-11-30",
         "weekday": 1
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-01",
+        "weekday": 2
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-02",
+        "weekday": 3
       }
     ]
   ],
   "current": {
-    "length": 6,
-    "start": "2026-11-25",
-    "end": "2026-11-30"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest": {
     "length": 12,
@@ -2003,7 +2003,7 @@
   "by_size": [
     [
       "Python",
-      2193166
+      2260784
     ],
     [
       "JavaScript",
