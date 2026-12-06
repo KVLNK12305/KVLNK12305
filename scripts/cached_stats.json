@@ -1,9 +1,8 @@
 {
-  "total": 943,
-  "active": 153,
+  "total": 950,
+  "active": 154,
   "best_week": 72,
   "weekly": [
-    0,
     11,
     12,
     7,
@@ -55,16 +54,10 @@
     11,
     6,
     16,
-    24
+    31,
+    0
   ],
   "weeks": [
-    [
-      {
-        "contributionCount": 0,
-        "date": "2025-12-06",
-        "weekday": 6
-      }
-    ],
     [
       {
         "contributionCount": 0,
@@ -1984,16 +1977,23 @@
         "weekday": 5
       },
       {
-        "contributionCount": 0,
+        "contributionCount": 7,
         "date": "2026-12-05",
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "contributionCount": 0,
+        "date": "2026-12-06",
+        "weekday": 0
       }
     ]
   ],
   "current": {
-    "length": 0,
-    "start": null,
-    "end": null
+    "length": 1,
+    "start": "2026-12-05",
+    "end": "2026-12-05"
   },
   "longest": {
     "length": 12,
@@ -2015,7 +2015,7 @@
     ],
     [
       "TypeScript",
-      588355
+      605147
     ],
     [
       "Rust",
