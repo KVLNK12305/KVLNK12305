@@ -1,9 +1,8 @@
 {
-  "total": 967,
-  "active": 154,
+  "total": 964,
+  "active": 155,
   "best_week": 72,
   "weekly": [
-    7,
     12,
     7,
     2,
@@ -55,16 +54,10 @@
     6,
     16,
     31,
-    21
+    22,
+    3
   ],
   "weeks": [
-    [
-      {
-        "contributionCount": 7,
-        "date": "2025-12-13",
-        "weekday": 6
-      }
-    ],
     [
       {
         "contributionCount": 8,
@@ -1984,16 +1977,23 @@
         "weekday": 5
       },
       {
-        "contributionCount": 0,
+        "contributionCount": 1,
         "date": "2026-12-12",
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "contributionCount": 3,
+        "date": "2026-12-13",
+        "weekday": 0
       }
     ]
   ],
   "current": {
-    "length": 0,
-    "start": null,
-    "end": null
+    "length": 2,
+    "start": "2026-12-12",
+    "end": "2026-12-13"
   },
   "longest": {
     "length": 12,
@@ -2003,7 +2003,7 @@
   "by_size": [
     [
       "Python",
-      2389121
+      2389187
     ],
     [
       "JavaScript",
