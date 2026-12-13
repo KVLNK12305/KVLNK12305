@@ -1,9 +1,9 @@
 {
-  "total": 964,
-  "active": 155,
+  "total": 956,
+  "active": 154,
   "best_week": 72,
   "weekly": [
-    12,
+    4,
     7,
     2,
     43,
@@ -59,11 +59,6 @@
   ],
   "weeks": [
     [
-      {
-        "contributionCount": 8,
-        "date": "2025-12-14",
-        "weekday": 0
-      },
       {
         "contributionCount": 0,
         "date": "2025-12-15",
@@ -1987,6 +1982,11 @@
         "contributionCount": 3,
         "date": "2026-12-13",
         "weekday": 0
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-14",
+        "weekday": 1
       }
     ]
   ],
@@ -2003,7 +2003,7 @@
   "by_size": [
     [
       "Python",
-      2389187
+      2390764
     ],
     [
       "JavaScript",
