@@ -46,8 +46,8 @@
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/SwapCache"><img src="./projects/swapcache.svg" width="100%" alt="SwapCache: Adaptive cache that switches between LRU and LFU eviction from live hit-rate analysis, with write-through memory."/></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/Akira"><img src="./projects/akira.svg" width="100%" alt="Akira: Gateway for non-human identities in machine-to-machine payment traffic: encrypted credential lifecycle, Rust-based attestation, and real-time anomaly detection that quarantines a credential when it drifts."/></a></td>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/K.A.I.R.O"><img src="./projects/k-a-i-r-o.svg" width="100%" alt="K.A.I.R.O: A brutalist life OS built on a 168-hour week: a time ledger, the cost of delay, deep-work telemetry and expenses logged in the background. Flutter, Isar, Riverpod."/></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/Akira"><img src="./projects/akira.svg" width="100%" alt="Akira: Gateway for non-human identities in machine-to-machine payment traffic: encrypted credential lifecycle, Rust-based attestation, and real-time anomaly detection that quarantines a credential when it drifts."/></a></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/KlaudTrace"><img src="./projects/klaudtrace.svg" width="100%" alt="KlaudTrace: Go CLI that reconstructs AWS incidents from CloudTrail logs by linking STS sessions to their original identities."/></a></td>

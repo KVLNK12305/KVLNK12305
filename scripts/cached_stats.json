@@ -1,7 +1,7 @@
 {
-  "total": 1065,
-  "active": 158,
-  "best_week": 102,
+  "total": 1083,
+  "active": 161,
+  "best_week": 116,
   "weekly": [
     2,
     43,
@@ -54,8 +54,8 @@
     31,
     22,
     14,
-    102,
-    7
+    116,
+    11
   ],
   "weeks": [
     [
@@ -233,12 +233,12 @@
         "weekday": 4
       },
       {
-        "contributionCount": 11,
+        "contributionCount": 13,
         "date": "2026-01-30",
         "weekday": 5
       },
       {
-        "contributionCount": 3,
+        "contributionCount": 1,
         "date": "2026-01-31",
         "weekday": 6
       }
@@ -334,12 +334,12 @@
         "weekday": 2
       },
       {
-        "contributionCount": 0,
+        "contributionCount": 1,
         "date": "2026-02-18",
         "weekday": 3
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 0,
         "date": "2026-02-19",
         "weekday": 4
       },
@@ -361,17 +361,17 @@
         "weekday": 0
       },
       {
-        "contributionCount": 6,
+        "contributionCount": 8,
         "date": "2026-02-23",
         "weekday": 1
       },
       {
-        "contributionCount": 8,
+        "contributionCount": 7,
         "date": "2026-02-24",
         "weekday": 2
       },
       {
-        "contributionCount": 3,
+        "contributionCount": 2,
         "date": "2026-02-25",
         "weekday": 3
       },
@@ -398,7 +398,7 @@
         "weekday": 0
       },
       {
-        "contributionCount": 16,
+        "contributionCount": 17,
         "date": "2026-03-02",
         "weekday": 1
       },
@@ -408,7 +408,7 @@
         "weekday": 2
       },
       {
-        "contributionCount": 2,
+        "contributionCount": 1,
         "date": "2026-03-04",
         "weekday": 3
       },
@@ -430,22 +430,22 @@
     ],
     [
       {
-        "contributionCount": 0,
+        "contributionCount": 2,
         "date": "2026-03-08",
         "weekday": 0
       },
       {
-        "contributionCount": 6,
+        "contributionCount": 4,
         "date": "2026-03-09",
         "weekday": 1
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 2,
         "date": "2026-03-10",
         "weekday": 2
       },
       {
-        "contributionCount": 19,
+        "contributionCount": 18,
         "date": "2026-03-11",
         "weekday": 3
       },
@@ -561,12 +561,12 @@
         "weekday": 3
       },
       {
-        "contributionCount": 0,
+        "contributionCount": 1,
         "date": "2026-04-02",
         "weekday": 4
       },
       {
-        "contributionCount": 4,
+        "contributionCount": 3,
         "date": "2026-04-03",
         "weekday": 5
       },
@@ -630,12 +630,12 @@
         "weekday": 2
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 2,
         "date": "2026-04-15",
         "weekday": 3
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 0,
         "date": "2026-04-16",
         "weekday": 4
       },
@@ -1523,12 +1523,12 @@
         "weekday": 3
       },
       {
-        "contributionCount": 4,
+        "contributionCount": 5,
         "date": "2026-10-01",
         "weekday": 4
       },
       {
-        "contributionCount": 7,
+        "contributionCount": 6,
         "date": "2026-10-02",
         "weekday": 5
       },
@@ -1935,12 +1935,12 @@
         "weekday": 4
       },
       {
-        "contributionCount": 0,
+        "contributionCount": 1,
         "date": "2026-12-18",
         "weekday": 5
       },
       {
-        "contributionCount": 5,
+        "contributionCount": 4,
         "date": "2026-12-19",
         "weekday": 6
       }
@@ -1967,12 +1967,12 @@
         "weekday": 3
       },
       {
-        "contributionCount": 0,
+        "contributionCount": 4,
         "date": "2026-12-24",
         "weekday": 4
       },
       {
-        "contributionCount": 12,
+        "contributionCount": 22,
         "date": "2026-12-25",
         "weekday": 5
       },
@@ -1984,15 +1984,15 @@
     ],
     [
       {
-        "contributionCount": 7,
+        "contributionCount": 11,
         "date": "2026-12-27",
         "weekday": 0
       }
     ]
   ],
   "current": {
-    "length": 3,
-    "start": "2026-12-25",
+    "length": 10,
+    "start": "2026-12-18",
     "end": "2026-12-27"
   },
   "longest": {
@@ -2003,15 +2003,15 @@
   "by_size": [
     [
       "Python",
-      2400365
+      2612019
+    ],
+    [
+      "Dart",
+      1441645
     ],
     [
       "JavaScript",
       815084
-    ],
-    [
-      "Dart",
-      807800
     ],
     [
       "TypeScript",
@@ -2019,11 +2019,15 @@
     ],
     [
       "Rust",
-      413717
+      425826
     ],
     [
       "Svelte",
       227258
+    ],
+    [
+      "TeX",
+      162353
     ],
     [
       "HTML",
@@ -2046,16 +2050,12 @@
       91256
     ],
     [
-      "TeX",
-      72050
+      "Kotlin",
+      72884
     ],
     [
       "Astro",
       68581
-    ],
-    [
-      "Kotlin",
-      42873
     ],
     [
       "C++",
@@ -2079,7 +2079,7 @@
     ],
     [
       "C",
-      7874
+      8291
     ],
     [
       "Swift",
@@ -2097,7 +2097,7 @@
   "by_repo": [
     [
       "Python",
-      4
+      5
     ],
     [
       "Go",
@@ -2138,7 +2138,7 @@
     "ContinueLater": 2,
     "KlaudTrace": 0,
     "CloudPulse": 0,
-    "TuneDeck": 16
+    "TuneDeck": 17
   },
   "repos": [
     {
@@ -2151,8 +2151,8 @@
       "langs": [
         "Python",
         "Rust",
-        "JavaScript",
         "TeX",
+        "JavaScript",
         "Shell",
         "C",
         "CSS",
@@ -2257,7 +2257,7 @@
       "desc": "Knowledge \u2022 Ascension \u2022 Introspection \u2022 Resilience \u2022 Overcoming",
       "stars": 0,
       "forks": 0,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-27",
       "home": "",
       "langs": [
         "Dart",
@@ -2276,9 +2276,11 @@
       "desc": "Konnichiwa, This is my profile",
       "stars": 1,
       "forks": 0,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-27",
       "home": "",
-      "langs": []
+      "langs": [
+        "Python"
+      ]
     },
     {
       "name": "Kiseki-ko",
@@ -2318,7 +2320,7 @@
     {
       "name": "TuneDeck",
       "desc": "Unofficial desktop, tray and terminal controller for JBL headphones on Linux and Windows.",
-      "stars": 16,
+      "stars": 17,
       "forks": 1,
       "pushed": "2026-12-26",
       "home": "tune-deck-sigma.vercel.app",
