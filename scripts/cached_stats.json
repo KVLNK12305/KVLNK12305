@@ -1,7 +1,7 @@
 {
-  "total": 1083,
-  "active": 161,
-  "best_week": 116,
+  "total": 1102,
+  "active": 162,
+  "best_week": 117,
   "weekly": [
     2,
     43,
@@ -54,16 +54,11 @@
     31,
     22,
     14,
-    116,
-    11
+    117,
+    29
   ],
   "weeks": [
     [
-      {
-        "contributionCount": 0,
-        "date": "2025-12-28",
-        "weekday": 0
-      },
       {
         "contributionCount": 2,
         "date": "2025-12-29",
@@ -1972,7 +1967,7 @@
         "weekday": 4
       },
       {
-        "contributionCount": 22,
+        "contributionCount": 23,
         "date": "2026-12-25",
         "weekday": 5
       },
@@ -1984,16 +1979,21 @@
     ],
     [
       {
-        "contributionCount": 11,
+        "contributionCount": 22,
         "date": "2026-12-27",
         "weekday": 0
+      },
+      {
+        "contributionCount": 7,
+        "date": "2026-12-28",
+        "weekday": 1
       }
     ]
   ],
   "current": {
-    "length": 10,
+    "length": 11,
     "start": "2026-12-18",
-    "end": "2026-12-27"
+    "end": "2026-12-28"
   },
   "longest": {
     "length": 12,
@@ -2003,7 +2003,7 @@
   "by_size": [
     [
       "Python",
-      2612019
+      2699387
     ],
     [
       "Dart",
@@ -2015,7 +2015,7 @@
     ],
     [
       "TypeScript",
-      731422
+      731421
     ],
     [
       "Rust",
@@ -2043,11 +2043,11 @@
     ],
     [
       "Shell",
-      106945
+      110298
     ],
     [
       "QML",
-      91256
+      99653
     ],
     [
       "Kotlin",
@@ -2055,7 +2055,7 @@
     ],
     [
       "Astro",
-      68581
+      68682
     ],
     [
       "C++",
@@ -2063,7 +2063,7 @@
     ],
     [
       "Lua",
-      23177
+      23779
     ],
     [
       "CMake",
@@ -2300,7 +2300,7 @@
       "desc": "Go CLI that reconstructs AWS incidents from CloudTrail logs by linking STS sessions to their original identities.",
       "stars": 0,
       "forks": 0,
-      "pushed": "2026-12-25",
+      "pushed": "2026-12-27",
       "home": "",
       "langs": [
         "Go"
@@ -2322,7 +2322,7 @@
       "desc": "Unofficial desktop, tray and terminal controller for JBL headphones on Linux and Windows.",
       "stars": 17,
       "forks": 1,
-      "pushed": "2026-12-26",
+      "pushed": "2026-12-28",
       "home": "tune-deck-sigma.vercel.app",
       "langs": [
         "Python",
@@ -2330,8 +2330,8 @@
         "Astro",
         "TypeScript",
         "Lua",
-        "PowerShell",
         "Shell",
+        "PowerShell",
         "CSS",
         "JavaScript"
       ]
