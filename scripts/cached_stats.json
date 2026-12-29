@@ -1,30 +1,30 @@
 {
-  "total": 1102,
-  "active": 162,
+  "total": 1025,
+  "active": 149,
   "best_week": 117,
   "weekly": [
-    2,
-    43,
+    0,
+    38,
     12,
     0,
-    46,
-    42,
-    26,
-    20,
+    44,
+    40,
+    18,
+    19,
     41,
     37,
     29,
-    8,
-    4,
-    9,
+    6,
+    3,
+    5,
     4,
     2,
-    2,
     0,
     0,
     0,
     0,
-    16,
+    0,
+    0,
     6,
     12,
     8,
@@ -33,37 +33,32 @@
     10,
     11,
     72,
-    68,
+    60,
     42,
     13,
     0,
-    20,
+    12,
+    11,
     14,
-    19,
     19,
     0,
     23,
     33,
-    55,
+    48,
     33,
     7,
     7,
-    11,
+    3,
     6,
     16,
     31,
     22,
     14,
     117,
-    29
+    36
   ],
   "weeks": [
     [
-      {
-        "contributionCount": 2,
-        "date": "2025-12-29",
-        "weekday": 1
-      },
       {
         "contributionCount": 0,
         "date": "2025-12-30",
@@ -102,12 +97,12 @@
         "weekday": 1
       },
       {
-        "contributionCount": 18,
+        "contributionCount": 14,
         "date": "2026-01-06",
         "weekday": 2
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 0,
         "date": "2026-01-07",
         "weekday": 3
       },
@@ -208,7 +203,7 @@
         "weekday": 0
       },
       {
-        "contributionCount": 11,
+        "contributionCount": 9,
         "date": "2026-01-26",
         "weekday": 1
       },
@@ -240,12 +235,12 @@
     ],
     [
       {
-        "contributionCount": 2,
+        "contributionCount": 1,
         "date": "2026-02-01",
         "weekday": 0
       },
       {
-        "contributionCount": 9,
+        "contributionCount": 8,
         "date": "2026-02-02",
         "weekday": 1
       },
@@ -292,12 +287,12 @@
         "weekday": 2
       },
       {
-        "contributionCount": 6,
+        "contributionCount": 0,
         "date": "2026-02-11",
         "weekday": 3
       },
       {
-        "contributionCount": 2,
+        "contributionCount": 0,
         "date": "2026-02-12",
         "weekday": 4
       },
@@ -339,7 +334,7 @@
         "weekday": 4
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 0,
         "date": "2026-02-20",
         "weekday": 5
       },
@@ -472,7 +467,7 @@
         "weekday": 1
       },
       {
-        "contributionCount": 2,
+        "contributionCount": 0,
         "date": "2026-03-17",
         "weekday": 2
       },
@@ -519,7 +514,7 @@
         "weekday": 3
       },
       {
-        "contributionCount": 3,
+        "contributionCount": 2,
         "date": "2026-03-26",
         "weekday": 4
       },
@@ -541,12 +536,12 @@
         "weekday": 0
       },
       {
-        "contributionCount": 2,
+        "contributionCount": 1,
         "date": "2026-03-30",
         "weekday": 1
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 0,
         "date": "2026-03-31",
         "weekday": 2
       },
@@ -566,7 +561,7 @@
         "weekday": 5
       },
       {
-        "contributionCount": 2,
+        "contributionCount": 0,
         "date": "2026-04-04",
         "weekday": 6
       }
@@ -662,12 +657,12 @@
         "weekday": 2
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 0,
         "date": "2026-04-22",
         "weekday": 3
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 0,
         "date": "2026-04-23",
         "weekday": 4
       },
@@ -837,12 +832,12 @@
         "weekday": 0
       },
       {
-        "contributionCount": 11,
+        "contributionCount": 0,
         "date": "2026-05-25",
         "weekday": 1
       },
       {
-        "contributionCount": 5,
+        "contributionCount": 0,
         "date": "2026-05-26",
         "weekday": 2
       },
@@ -1190,7 +1185,7 @@
         "weekday": 4
       },
       {
-        "contributionCount": 15,
+        "contributionCount": 7,
         "date": "2026-07-31",
         "weekday": 5
       },
@@ -1328,7 +1323,7 @@
         "weekday": 2
       },
       {
-        "contributionCount": 10,
+        "contributionCount": 2,
         "date": "2026-08-26",
         "weekday": 3
       },
@@ -1375,19 +1370,19 @@
         "weekday": 4
       },
       {
-        "contributionCount": 10,
+        "contributionCount": 8,
         "date": "2026-09-04",
         "weekday": 5
       },
       {
-        "contributionCount": 1,
+        "contributionCount": 0,
         "date": "2026-09-05",
         "weekday": 6
       }
     ],
     [
       {
-        "contributionCount": 7,
+        "contributionCount": 2,
         "date": "2026-09-06",
         "weekday": 0
       },
@@ -1592,7 +1587,7 @@
         "weekday": 3
       },
       {
-        "contributionCount": 20,
+        "contributionCount": 13,
         "date": "2026-10-15",
         "weekday": 4
       },
@@ -1725,7 +1720,7 @@
         "weekday": 0
       },
       {
-        "contributionCount": 8,
+        "contributionCount": 0,
         "date": "2026-11-09",
         "weekday": 1
       },
@@ -1987,13 +1982,18 @@
         "contributionCount": 7,
         "date": "2026-12-28",
         "weekday": 1
+      },
+      {
+        "contributionCount": 7,
+        "date": "2026-12-29",
+        "weekday": 2
       }
     ]
   ],
   "current": {
-    "length": 11,
+    "length": 12,
     "start": "2026-12-18",
-    "end": "2026-12-28"
+    "end": "2026-12-29"
   },
   "longest": {
     "length": 12,
@@ -2003,19 +2003,19 @@
   "by_size": [
     [
       "Python",
-      2699387
+      2699428
     ],
     [
       "Dart",
       1441645
     ],
     [
-      "JavaScript",
-      815084
-    ],
-    [
       "TypeScript",
       731421
+    ],
+    [
+      "JavaScript",
+      567757
     ],
     [
       "Rust",
@@ -2027,15 +2027,11 @@
     ],
     [
       "TeX",
-      162353
+      147141
     ],
     [
       "HTML",
-      126150
-    ],
-    [
-      "CSS",
-      124056
+      124129
     ],
     [
       "Go",
@@ -2044,6 +2040,10 @@
     [
       "Shell",
       110298
+    ],
+    [
+      "CSS",
+      105377
     ],
     [
       "QML",
@@ -2104,11 +2104,11 @@
       2
     ],
     [
-      "JavaScript",
-      2
+      "Dart",
+      1
     ],
     [
-      "Dart",
+      "JavaScript",
       1
     ],
     [
@@ -2129,7 +2129,6 @@
     "SwapCache": 1,
     "Everust": 1,
     "F1_Case_Study": 0,
-    "Kiseki-ko": 1,
     "GhostShell": 0,
     "Akira": 0,
     "K.A.I.R.O": 0,
@@ -2146,7 +2145,7 @@
       "desc": "SDN defense system that scores hosts with eBPF/XDP and Rust, then redirects suspicious traffic to honeypots using OpenFlow.",
       "stars": 2,
       "forks": 0,
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-29",
       "home": "https://active-defence-gateway36.vercel.app/",
       "langs": [
         "Python",
@@ -2276,23 +2275,10 @@
       "desc": "Konnichiwa, This is my profile",
       "stars": 1,
       "forks": 0,
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-28",
       "home": "",
       "langs": [
         "Python"
-      ]
-    },
-    {
-      "name": "Kiseki-ko",
-      "desc": "",
-      "stars": 1,
-      "forks": 0,
-      "pushed": "2026-11-08",
-      "home": "https://kiseki-ko.vercel.app",
-      "langs": [
-        "JavaScript",
-        "CSS",
-        "HTML"
       ]
     },
     {

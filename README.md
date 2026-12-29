@@ -39,22 +39,21 @@
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/ContinueLater"><img src="./projects/continuelater.svg" width="100%" alt="ContinueLater: Browser extension that saves your place in videos, articles and docs so you can resume in one click."/></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/Kiseki-ko"><img src="./projects/kiseki-ko.svg" width="100%" alt="Kiseki-ko: My portfolio, live on Vercel."/></a></td>
-  </tr>
-  <tr>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/Everust"><img src="./projects/everust.svg" width="100%" alt="Everust: Flight recorder for Rust services. Keeps a rolling in-memory buffer of runtime events, snapshots it on an executor stall or lock contention, and replays it in a visual post-mortem workbench."/></a></td>
+  </tr>
+  <tr>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/SwapCache"><img src="./projects/swapcache.svg" width="100%" alt="SwapCache: Adaptive cache that switches between LRU and LFU eviction from live hit-rate analysis, with write-through memory."/></a></td>
-  </tr>
-  <tr>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/K.A.I.R.O"><img src="./projects/k-a-i-r-o.svg" width="100%" alt="K.A.I.R.O: A brutalist life OS built on a 168-hour week: a time ledger, the cost of delay, deep-work telemetry and expenses logged in the background. Flutter, Isar, Riverpod."/></a></td>
+  </tr>
+  <tr>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/KlaudTrace"><img src="./projects/klaudtrace.svg" width="100%" alt="KlaudTrace: Go CLI that reconstructs AWS incidents from CloudTrail logs by linking STS sessions to their original identities."/></a></td>
-  </tr>
-  <tr>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/Akira"><img src="./projects/akira.svg" width="100%" alt="Akira: Gateway for non-human identities in machine-to-machine payment traffic: encrypted credential lifecycle, Rust-based attestation, and real-time anomaly detection that quarantines a credential when it drifts."/></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/CloudPulse"><img src="./projects/cloudpulse.svg" width="100%" alt="CloudPulse: Detects Azure security exposures and cost anomalies, links them into incidents, and applies human-approved fixes with rollback."/></a></td>
   </tr>
   <tr>
+    <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/CloudPulse"><img src="./projects/cloudpulse.svg" width="100%" alt="CloudPulse: Detects Azure security exposures and cost anomalies, links them into incidents, and applies human-approved fixes with rollback."/></a></td>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/GhostShell"><img src="./projects/ghostshell.svg" width="100%" alt="GhostShell: Silent defensive daemon for Linux hosts. Watches sockets, process lineage and auth logs, kills what crosses the line, and exports encrypted threat logs."/></a></td>
+  </tr>
+  <tr>
     <td width="50%" valign="top"><a href="https://github.com/KVLNK12305/F1_Case_Study"><img src="./projects/f1-case-study.svg" width="100%" alt="F1_Case_Study: The evolution of Formula 1 in data: safety systems, hidden aero tricks, driver aggression, team spending and tyre strategy, in one notebook."/></a></td>
   </tr>
 </table>
