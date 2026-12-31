@@ -1,6 +1,6 @@
 {
-  "total": 1038,
-  "active": 150,
+  "total": 1055,
+  "active": 151,
   "best_week": 120,
   "weekly": [
     0,
@@ -55,15 +55,10 @@
     22,
     14,
     120,
-    39
+    56
   ],
   "weeks": [
     [
-      {
-        "contributionCount": 0,
-        "date": "2025-12-31",
-        "weekday": 3
-      },
       {
         "contributionCount": 0,
         "date": "2026-01-01",
@@ -1984,26 +1979,31 @@
         "weekday": 2
       },
       {
-        "contributionCount": 3,
+        "contributionCount": 5,
         "date": "2026-12-30",
         "weekday": 3
+      },
+      {
+        "contributionCount": 15,
+        "date": "2026-12-31",
+        "weekday": 4
       }
     ]
   ],
   "current": {
-    "length": 13,
+    "length": 14,
     "start": "2026-12-18",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "longest": {
-    "length": 13,
+    "length": 14,
     "start": "2026-12-18",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "by_size": [
     [
       "Python",
-      2699428
+      2714412
     ],
     [
       "Dart",
@@ -2011,11 +2011,11 @@
     ],
     [
       "TypeScript",
-      731421
+      731929
     ],
     [
       "JavaScript",
-      627558
+      669296
     ],
     [
       "Rust",
@@ -2039,7 +2039,7 @@
     ],
     [
       "Shell",
-      110298
+      110919
     ],
     [
       "CSS",
@@ -2047,7 +2047,7 @@
     ],
     [
       "QML",
-      99653
+      99353
     ],
     [
       "Kotlin",
@@ -2055,7 +2055,7 @@
     ],
     [
       "Astro",
-      68682
+      71543
     ],
     [
       "C++",
@@ -2080,6 +2080,10 @@
     [
       "C",
       8291
+    ],
+    [
+      "Inno Setup",
+      3056
     ],
     [
       "Swift",
@@ -2275,7 +2279,7 @@
       "desc": "Konnichiwa, This is my profile",
       "stars": 1,
       "forks": 0,
-      "pushed": "2026-12-29",
+      "pushed": "2026-12-30",
       "home": "",
       "langs": [
         "Python"
@@ -2308,7 +2312,7 @@
       "desc": "Unofficial desktop, tray and terminal controller for JBL headphones on Linux and Windows.",
       "stars": 19,
       "forks": 1,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-31",
       "home": "tune-deck-sigma.vercel.app",
       "langs": [
         "Python",
@@ -2319,6 +2323,7 @@
         "Shell",
         "PowerShell",
         "CSS",
+        "Inno Setup",
         "JavaScript"
       ]
     }
